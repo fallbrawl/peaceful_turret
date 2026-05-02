@@ -2,7 +2,13 @@
 
 An automated face-tracking turret system built with a distributed architecture. This project leverages a Raspberry Pi Zero 2W for high-level computer vision and an STM32 Nucleo for low-level hardware control.
 
-<video src="doc_2026-05-02_14-03-09.mp4" controls="controls" style="max-width: 100%;" autoplay="autoplay" loop="loop" muted="muted">
+
+<video src="https://github.com/user-attachments/assets/bd98aa8b-c3d2-45a3-b06e-d1d9dbee4123" 
+       controls="controls" 
+       muted="muted" 
+       autoplay="autoplay" 
+       loop="loop" 
+       style="max-width: 100%;">
 </video>
 
 ## 📖 Description

@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"name": "stm_motor_node",
+			"path": "../stm_motor_node"
+		}
+	],
+	"settings": {}
+}

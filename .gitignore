@@ -1,0 +1,14 @@
+.DS_Store
+*.log
+*.tmp
+
+pi_zero_vision_node/venv/
+pi_zero_vision_node/__pycache__/
+pi_zero_vision_node/*.py[cod]
+
+stm_motor_node/.pio/
+stm_motor_node/.vscode/
+stm_motor_node/EWARM/**/Obj/
+stm_motor_node/EWARM/**/List/
+stm_motor_node/*.elf
+stm_motor_node/*.bin
